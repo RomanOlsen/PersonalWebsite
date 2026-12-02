@@ -11,18 +11,18 @@ export interface Habit {
 }
 
 export const habits: Habit[] = [
-  {
-    id: "morning",
-    name: "Morning Routine",
-    description: "Tracked each morning.",
-    color: "#d97706",
-  },
-  {
-    id: "night",
-    name: "Night Routine",
-    description: "Tracked each night.",
-    color: "#4f46e5",
-  },
+  // {
+  //   id: "morning",
+  //   name: "Morning Routine",
+  //   description: "Tracked each morning.",
+  //   color: "#d97706",
+  // },
+  // {
+  //   id: "night",
+  //   name: "Night Routine",
+  //   description: "Tracked each night.",
+  //   color: "#4f46e5",
+  // },
 ];
 
 export function currentStreak(days: HabitDay[]): number {
